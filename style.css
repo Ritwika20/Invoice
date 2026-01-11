@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #fff;
+}
+
+table {
+  width: 900px;
+  margin: 20px auto;
+  border-collapse: collapse;
+  border: 2px solid #000;
+}
+
+td,
+th {
+  border: 1px solid #000;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.no-border {
+  border: none;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+}
+
+.big {
+  font-size: 30px;
+  font-weight: bold;
+  height: 200px;
+}
